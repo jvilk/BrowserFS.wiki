@@ -8,6 +8,18 @@ We'll go through each of these steps below.
 
 ### Instantiate a root file system
 
+The root file system determines how to read and write files. BrowserFS file systems could be implemented using anything, such as browser-local storage, in-memory storage, or cloud storage.
+
+See our [documentation page](http://jvilk.github.io/BrowserFS/) for information on the file systems that BrowserFS ships with. They will appear as subclasses of `BrowserFS.FileSystem`. Note that clients of BrowserFS can define custom file systems; as long as they obey and inherit the `BrowserFS.FileSystem` class, they should function without issue.
+
+Once you have constructed a root file system, simply pass it to `BrowserFS.initialize`, like so:
+
+```
+// Instantiate a file system backed by localStorage
+var lsfs = new BrowserFS.FileSystem.LocalStorage();
+BrowserFS.initialize(lsfs);
+```
+
 ### Instantiate BrowserFS with the root file system
 
 ### *[Optional]*  Install BrowserFS's global variables
