@@ -16,3 +16,10 @@ The short-term BrowserFS roadmap looks like the following:
 * Add read-only property and symlink/hardlink support to the `XmlHttpRequest` backend (accomplished through a server-side metadata index file).
 
 Once this is done, I will be confident that BrowserFS is ready for adoption.
+
+Future ideas:
+* Add automatic WebWorker support through `ProxyFile` objects that only support asynchronous functions and a proxy-version of the Node APIs.
+* Add a 'mountable file system' that allows you to mount multiple backends in a simple in-memory directory hierarchy. This will double as a temporary in-memory file system.
+* Cloud storage backends.
+* Hybrid XHR / in-memory / browser-local backend: Useful for applications that are hosted locally, need to read a lot of data and manipulate some of it *synchronously*, and the data needs to persist somehow.
+* ASM.js FFI: This will give ASM.js applications access to a synchronous file system.
