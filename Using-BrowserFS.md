@@ -27,3 +27,26 @@ BrowserFS.initialize(lsfs);
 
 ### *[Optional]*  Install BrowserFS's global variables
 
+If you wish to write code as if you were using NodeJS, you will want to install our polyfills of Node's global variables/functions.
+
+```
+BrowserFS.install(window);
+```
+
+Once this has completed, you can write code like the following:
+```
+var fs = require('fs');
+fs.readFile('/foo/bar.txt', function(err, data) {
+  // Callback code goes here
+});
+```
+
+If you do not do this, you will have to write code like this:
+```
+var fs = BrowserFS.node.fs;
+fs.readFile('/foo/bar.txt', function(err, data) {
+  // Callback code goes here
+});
+```
+
+Note that we monkey-patch `require` if it is already defined globally, so it should not conflict with other libraries such as RequireJS unless you have modules that clash with Node module names (e.g. `fs` and `path`).
