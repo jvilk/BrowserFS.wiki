@@ -4,4 +4,4 @@ Welcome! The goal of this wiki is to provide you with information on how to use 
 * [[Using BrowserFS]]: How do I use BrowserFS in my project? Describes how to get up-and-running.
 * [[Backends]]: Describes how to implement a backend, and why you would want to do that.
 * [[Browser Compatibility]]: Describes the browsers that BrowserFS is known to work in, and any compatibility notes.
-
+* [[Status]]: See the current status of BrowserFS and future goals.
