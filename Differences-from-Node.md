@@ -1,6 +1,8 @@
+BrowserFS should be able to run most existing code that uses the Node file system interface. However, there are a few areas in which we differ that might impact compatibility.
+
 ### API Differences
 
-* BrowserFS buffers cannot be read from or written to like arrays.
+* BrowserFS buffers cannot be read from or written to like arrays, as JavaScript has no form of operator overloading.
   * Equivalent to `buf[1] = 2`: `buf.writeUInt8(2,1)`
   * Equivalent to `a = buf[1]`: `buf.readUInt8(1)`
 * BrowserFS buffers' `read` and `write` functions do not support the optional `noAssert=true` parameter; they will always throw a `RangeError` if you attempt to read or write past the end of the buffer.
