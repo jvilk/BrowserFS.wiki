@@ -1,3 +1,7 @@
+BrowserFS is an API that can be 'backed' by various 'backends'. Each backend can be thought of as a 'file system' type. Backends determine where file data is written to and read from.
+
+The backend API gives a large degree of flexibility to backend implementers. For example, a backend could be read-only and pull data from a webserver using XHR, or could read and write files to a cloud storage provider. The user does not have to deal with this complexity, since the user will use the Node API with each backend.
+
 Why add a backend to BrowserFS?
 -----------------------------------------------
 If you write a backend for BrowserFS, you get the following for free:
