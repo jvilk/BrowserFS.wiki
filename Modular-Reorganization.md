@@ -7,20 +7,22 @@ A GitHub organisation will be created to house all related repositories. These a
     - Local
         - LocalStorage
         - XHR
-        - In memory
+        - In-memory
         - IndexedDB (planned)
-        - FileSystem (planned)
+        - FileSystem ([work-in-progress][1])
     - Cloud
         - Dropbox
-        - Google Drive
+        - Google Drive ([postponed][2])
 
 - The test suite. This will contain both the test data and specs.
+
+[1]: https://github.com/lavelle/BrowserFS/tree/html5-fs
+[2]: https://github.com/lavelle/BrowserFS/issues/6
 
 Each backend will be registered on Bower, under the namespace `bfs-`, eg. `bfs-dropbox`. They will all depend on `browserfs`, so that installing one via backend gets you the core too. The test suite will not be registered on Bower but can be cloned from its repository. The user can then `bower install bfs-backend1 bfs-backend2 ...` from the test suite to get a custom set of backends to test.
 
 Bower resolves dependencies to a flat structure so you'll only get one copy of the core.
 
 The user then runs `make test` from the test suite. 
-
 
 
