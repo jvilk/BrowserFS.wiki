@@ -19,7 +19,7 @@ A GitHub organisation will be created to house all related repositories. These a
 [1]: https://github.com/lavelle/BrowserFS/tree/html5-fs
 [2]: https://github.com/lavelle/BrowserFS/issues/6
 
-Each backend will be registered on Bower, under the namespace `bfs-`, eg. `bfs-dropbox`. They will all depend on `browserfs`, so that installing one via backend gets you the core too. The test suite will not be registered on Bower but can be cloned from its repository. The user can then `bower install bfs-backend1 bfs-backend2 ...` from the test suite to get a custom set of backends to test.
+Each backend will be registered on Bower, under the namespace `bfs-`, eg. `bfs-dropbox`. They will all depend on `browserfs`, so that installing one via backend gets you the core too. The test suite will not be registered on Bower but can be cloned from its repository. The user can then `bower install bfs-backend1 bfs-backend2 ...` from the test suite to get a custom set of backends to test. Each backend can specify its own custom dependencies in its Bower manifest. For example, only the Dropbox backend requires the Dropbox.js library. This further reduces the size of the core library by modularising the third-party libraries as well as the backends themselves.
 
 Bower resolves dependencies to a flat structure so you'll only get one copy of the core.
 
