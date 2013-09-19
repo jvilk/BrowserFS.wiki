@@ -1,8 +1,10 @@
 ## Benchmarks
 
-*What kind of machine, with which benchmark code? How many trials? Best-of-n or average times?*
+All tests run on a 1.8 GHz quad-core processor. Times given are the arithmetic mean of the results of 10 trials. View the source of the full [benchmark suite](https://github.com/lavelle/BrowserFS/tree/benchmark/test/benchmark).
 
 ### Appending data
+
+[Benchmark code](https://github.com/lavelle/BrowserFS/blob/benchmark/test/benchmark/bench-fs-append-file.js)
 
 #### Appending 100 random 100-character strings
 
