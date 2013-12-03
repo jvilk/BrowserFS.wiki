@@ -5,4 +5,3 @@ Welcome! The goal of this wiki is to provide you with information on how to use 
 * [[Backends]]: Describes how to implement a backend, and why you would want to do that.
 * [[Browser Compatibility]]: Describes the browsers that BrowserFS is known to work in, and any compatibility notes.
 * [[Status]]: See the current status of BrowserFS and future goals.
-* [[Performance]]: A rundown of the performance of the various backends, with benchmarks, to help you weigh up the advantages of each one.
