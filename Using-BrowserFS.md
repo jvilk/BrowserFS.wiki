@@ -10,7 +10,7 @@ We'll go through each of these steps below.
 
 The root file system determines how to read and write files. BrowserFS file systems could be implemented using anything, such as browser-local storage, in-memory storage, or cloud storage.
 
-See our [documentation page](http://jvilk.github.io/BrowserFS/) for information on the file systems that BrowserFS ships with. They will appear as subclasses of `BrowserFS.FileSystem`. Note that clients of BrowserFS can define custom file systems; as long as they obey and inherit the `BrowserFS.FileSystem` class, they should function without issue.
+All of our file systems will appear as objects on `BrowserFS.FileSystem`. Note that clients of BrowserFS can define custom file systems; as long as they obey and inherit the `BrowserFS.FileSystem` class, they should function without issue.
 
 ```
 // Instantiate a file system backed by localStorage
@@ -43,7 +43,7 @@ fs.readFile('/foo/bar.txt', function(err, data) {
 
 If you do not do this, you will have to write code like this:
 ```
-var fs = BrowserFS.node.fs;
+var fs = BrowserFS.require('fs');
 fs.readFile('/foo/bar.txt', function(err, data) {
   // Callback code goes here
 });
