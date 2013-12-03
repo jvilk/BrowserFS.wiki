@@ -17,4 +17,4 @@ BrowserFS should be able to run most existing code that uses the Node file syste
 
 In Node, a 'file descriptor' is a typical integer-based POSIX file descriptor.
 
-In BrowserFS, a file descriptor is an object. However, this will not impact your program's logic, unless your program actually reads the contents of the file descriptor. You will still pass it to the normal Node API methods, such as `fs.fstat()`. As long as you treat the file descriptor as an abstract token that you pass into the Node API, your program will work correctly.
+In BrowserFS, a file descriptor is an object. However, this will not impact your program's logic, unless your program actually reads the contents of the file descriptor or attempts to write it to a typed array. You will still pass it to the normal Node API methods, such as `fs.fstat()`. As long as you treat the file descriptor as an abstract token that you pass into the Node API, your program will work correctly.
