@@ -13,44 +13,44 @@
   </tr>
   <tr>
     <td>XmlHttpRequest</td>
-    <td>True</td>
-    <td>True</td>
-    <td>False</td>
-    <td>False</td>
+    <td>✓</td>
+    <td>✓</td>
+    <td>✗</td>
+    <td>✗</td>
   </tr>
   <tr>
     <td>Zip FS</td>
-    <td>True</td>
-    <td>True</td>
-    <td>False</td>
-    <td>False</td>
+    <td>✓</td>
+    <td>✓</td>
+    <td>✗</td>
+    <td>✗</td>
   </tr>
   <tr>
     <td>LocalStorage</td>
-    <td>False</td>
-    <td>True</td>
-    <td>True</td>
-    <td>False</td>
+    <td>✗</td>
+    <td>✓</td>
+    <td>✓</td>
+    <td>✗</td>
   </tr>
   <tr>
     <td>HTML5 FileSystem</td>
-    <td>False</td>
-    <td>False</td>
-    <td>False</td>
-    <td>False</td>
+    <td>✗</td>
+    <td>✗</td>
+    <td>✗</td>
+    <td>✗</td>
   </tr>
   <tr>
     <td>In-memory</td>
-    <td>False</td>
-    <td>True</td>
-    <td>True</td>
-    <td>False</td>
+    <td>✗</td>
+    <td>✓</td>
+    <td>✓</td>
+    <td>✗</td>
   </tr>
   <tr>
     <td>Dropbox</td>
-    <td>False</td>
-    <td>False</td>
-    <td>False</td>
-    <td>False</td>
+    <td>✗</td>
+    <td>✗</td>
+    <td>✗</td>
+    <td>✗</td>
   </tr>
 </table>
