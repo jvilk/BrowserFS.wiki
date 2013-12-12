@@ -43,7 +43,7 @@ fs.readFile('/foo/bar.txt', function(err, data) {
 
 If you do not do this, you will have to write code like this:
 ```
-var fs = BrowserFS.require('fs');
+var fs = BrowserFS.BFSRequire('fs');
 fs.readFile('/foo/bar.txt', function(err, data) {
   // Callback code goes here
 });
