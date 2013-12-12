@@ -116,3 +116,4 @@ mfs.mount('/data', new BrowserFS.FileSystem.XmlHttpRequest());
 mfs.mount('/home', new BrowserFS.FileSystem.LocalStorage());
 ```
 
+Since MountableFileSystem simply proxies requests to mounted file systems, it supports all of the operations that the mounted file systems support.
