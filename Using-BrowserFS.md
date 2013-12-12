@@ -17,6 +17,8 @@ All of our file systems will appear as objects on `BrowserFS.FileSystem`. Note t
 var lsfs = new BrowserFS.FileSystem.LocalStorage();
 ```
 
+See [[Available Backends]] for more information on how to instantiate particular backends.
+
 ### Initialize BrowserFS with the root file system
 
 Once you have constructed a root file system, simply pass it to `BrowserFS.initialize`, like so:
