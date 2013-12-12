@@ -1,15 +1,55 @@
 <table>
   <tr>
+    <th></th>
+    <th></th>
+    <th colspan="3">Optional API Support</th>
+  </tr>
+  <tr>
     <th>Backend Name</th>
     <th>Read-only?</th>
-    <th>Synchronous?</th>
-    <th>Supports Properties?</th>
-    <th>Supports links?</th>
+    <th>Synchronous</th>
+    <th>Properties</th>
+    <th>Links</th>
   </tr>
   <tr>
     <td>XmlHttpRequest</td>
     <td>True</td>
     <td>True</td>
+    <td>False</td>
+    <td>False</td>
+  </tr>
+  <tr>
+    <td>Zip FS</td>
+    <td>True</td>
+    <td>True</td>
+    <td>False</td>
+    <td>False</td>
+  </tr>
+  <tr>
+    <td>LocalStorage</td>
+    <td>False</td>
+    <td>True</td>
+    <td>True</td>
+    <td>False</td>
+  </tr>
+  <tr>
+    <td>HTML5 FileSystem</td>
+    <td>False</td>
+    <td>True</td>
+    <td>False</td>
+    <td>False</td>
+  </tr>
+  <tr>
+    <td>In-memory</td>
+    <td>False</td>
+    <td>True</td>
+    <td>True</td>
+    <td>False</td>
+  </tr>
+  <tr>
+    <td>Dropbox</td>
+    <td>False</td>
+    <td>False</td>
     <td>False</td>
     <td>False</td>
   </tr>
