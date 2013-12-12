@@ -7,6 +7,7 @@ BrowserFS should be able to run most existing code that uses the Node file syste
   * Equivalent to `a = buf[1]`: `buf.readUInt8(1)`
 * Buffers' `read` and `write` functions do not support the optional `noAssert=true` parameter; they will always throw a `RangeError` if you attempt to read or write past the end of the buffer
 * Only a subset of backends support the synchronous Node API, due to the asynchronous nature of the web
+  * This can nicely checked on the file system instance using `supportsSynch()`.
 * Does not support watch/unwatch functionality.
 * Does not (yet) support Node's read or write stream objects.
 * Does not support the following NodeJS oddities:
