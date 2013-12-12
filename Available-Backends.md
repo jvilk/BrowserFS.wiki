@@ -57,9 +57,9 @@
 
 ## XmlHttpRequest
 
-* `Constructor`: `new BrowserFS.FileSystems.XmlHttpRequest(listing_url, prefix_url);`
+* **Constructor**: `new BrowserFS.FileSystems.XmlHttpRequest(listing_url, prefix_url);`
 
-In the constructor, `XmlHttpRequest` will fetch the file system index from `listing_url`, parse it, and populate its index. Note that `prefix_url` is not prepended to `listing_url`.
+In the constructor, `XmlHttpRequest` will fetch the file system index from `listing_url`, parse it, and populate its index. Note that `prefix_url` is not prepended to `listing_url`. The file system index must be generated using `tools/XHRIndexer.coffee`.
 
 `prefix_url` is prepended to any file locations in the file index. e.g. if `prefix_url = 'data/`, and the user wants to open the file `/foo.txt`, the file system will fetch file `data/foo.txt`.
 
@@ -67,10 +67,31 @@ Defaults to `listing_url = index.json`, and `prefix_url = ""`.
 
 ## Zip FS
 
+* **Constructor**: `new BrowserFS.FileSystem.ZipFS(zip_data)`, where `zip_data` is a buffer containing the contents of a zip file.
+
+In the constructor, ZipFS will read the directory index of the zip file and populate its internal index. It will decompress individual files as you open them.
+
 ## LocalStorage
+
+* **Constructor**: `new BrowserFS.FileSystem.LocalStorage()`
+
+No configuration required. `LocalStorage` will map its file system onto the browser's `localStorage`. In the constructor, it will initialize its file index with any files from previous sessions that it finds in `localStorage`.
 
 ## HTML5 FileSystem
 
+* **Constructor**: `new BrowserFS.FileSystem.HTML5FS(size, type)`, where `type` is one of `window.PERSISTENT` or `window.TEMPORARY` (defaults to `PERSISTENT`)
+* Prior to use, must call `allocate` with a callback and wait for the callback to be triggered (the user may be prompted to accept/reject your quota request).
+
+Uses the HTML5 FileSystem to store files in the browser. Note that, since this API is only available in Chrome, this file system only works in Chrome.
+
 ## In-memory
 
+* **Constructor**: `new BrowserFS.FileSystem.InMemory()`
+
+Not much to say here. It instantiates an empty in-memory filesystem that you can use for scratch files.
+
 ## Dropbox
+
+* **Constructor**: `new BrowserFS.FileSystem.Dropbox(client)`, where client is an *authenticated* instance of the [dropbox-js client](https://github.com/dropbox/dropbox-js).
+
+You must use the Dropbox-js library to authenticate the user. Once that is done, you can pass it to this constructor to seamlessly use it within BrowserFS.
