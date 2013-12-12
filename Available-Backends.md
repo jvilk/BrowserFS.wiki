@@ -53,6 +53,13 @@
     <td>✗</td>
     <td>✗</td>
   </tr>
+  <tr>
+    <td>MountableFileSystem</td>
+    <td>N/A</td>
+    <td>N/A</td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr>
 </table>
 
 ## XmlHttpRequest
@@ -95,3 +102,17 @@ Not much to say here. It instantiates an empty in-memory filesystem that you can
 * **Constructor**: `new BrowserFS.FileSystem.Dropbox(client)`, where client is an *authenticated* instance of the [dropbox-js client](https://github.com/dropbox/dropbox-js).
 
 You must use the Dropbox-js library to authenticate the user. Once that is done, you can pass it to this constructor to seamlessly use it within BrowserFS.
+
+## MountableFileSystem
+
+* **Constructor**: `new BrowserFS.FileSystem.MountableFileSystem()`
+
+With no mounted file systems, `MountableFileSystem` acts as a simple `InMemory` filesystem.
+
+You can mount file systems like so:
+```
+var mfs = new BrowserFS.FileSystem.MountableFileSystem();
+mfs.mount('/data', new BrowserFS.FileSystem.XmlHttpRequest());
+mfs.mount('/home', new BrowserFS.FileSystem.LocalStorage());
+```
+
