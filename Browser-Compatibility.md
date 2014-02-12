@@ -4,6 +4,7 @@ At the moment, BrowserFS has been tested to work in the latest version of the fo
 * Firefox
 * Safari
 * Opera
+* Internet Explorer 11
 * Internet Explorer 10
 * Internet Explorer 9
 * Internet Explorer 8
