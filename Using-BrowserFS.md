@@ -12,7 +12,7 @@ The root file system determines how to read and write files. BrowserFS file syst
 
 All of our file systems will appear as objects on `BrowserFS.FileSystem`. Note that clients of BrowserFS can define custom file systems; as long as they obey and inherit the `BrowserFS.FileSystem` class, they should function without issue.
 
-```
+```{typescript}
 // Instantiate a file system backed by localStorage
 var lsfs = new BrowserFS.FileSystem.LocalStorage();
 ```
@@ -23,7 +23,7 @@ See [[Available Backends]] for more information on how to instantiate particular
 
 Once you have constructed a root file system, simply pass it to `BrowserFS.initialize`, like so:
 
-```
+```{typescript}
 BrowserFS.initialize(lsfs);
 ```
 
@@ -31,12 +31,12 @@ BrowserFS.initialize(lsfs);
 
 If you wish to write code as if you were using NodeJS, you will want to install our polyfills of Node's global variables/functions.
 
-```
+```{typescript}
 BrowserFS.install(window);
 ```
 
 Once this has completed, you can write code like the following:
-```
+```{typescript}
 var fs = require('fs');
 fs.readFile('/foo/bar.txt', function(err, data) {
   // Callback code goes here
@@ -44,7 +44,7 @@ fs.readFile('/foo/bar.txt', function(err, data) {
 ```
 
 If you do not do this, you will have to write code like this:
-```
+```{typescript}
 var fs = BrowserFS.BFSRequire('fs');
 fs.readFile('/foo/bar.txt', function(err, data) {
   // Callback code goes here
