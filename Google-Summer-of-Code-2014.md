@@ -43,3 +43,17 @@ The main technical challenge in this work will be to learn how to effectively co
 * Experience with RESTful web services. The [Google Drive API](https://developers.google.com/drive/v1/reference/) is exposed as a RESTful web service.
 
 ## Speed regression test suite
+
+BrowserFS has a decently complete unit testing suite, but it does not have any benchmarks to measure its performance. This project would involve:
+
+* Designing and implementing a suite of benchmarks to exercise different file system use cases and scenarios.
+* Implementing a benchmark suite runner that can be run automatically.
+  * The runner should produce benchmark results as a JSON object.
+* Running the benchmark suite over a set of past commits to track how BrowserFS's speed has changed over time in multiple browsers.
+* [Extra] Design and implement a web frontend that parses the JSON data and presents it in a useful form.
+
+We recommend that the student work *backward* -- e.g. implement the benchmark suite runner before the actual benchmark suite. A successful student will produce a working benchmark suite runner, and a suite of basic benchmarks.
+
+### Technical Challenges
+
+### Ideal Skills
