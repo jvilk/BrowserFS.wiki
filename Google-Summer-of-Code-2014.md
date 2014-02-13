@@ -60,4 +60,6 @@ The main technical challenge is designing and implementing the test suite runner
 
 ### Ideal Skills
 
-* 
+* Experience with writing performance benchmarks.
+* Experience with JavaScript build systems (we use [Grunt](http://gruntjs.com/)).
+* [Extra] Experience with web page design/development.
