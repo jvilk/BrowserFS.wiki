@@ -36,7 +36,7 @@ The second goal for the project, a stretch goal, is to make the backend more eff
  
 ### Technical Challenges
 
-The main technical challenge in this work will be to learn how to effectively communicate with Google Drive to list/download/upload/etc. files. Once you learn how to do that, implementing the file system should not be too difficult. BrowserFS provides many useful tools for most of the common tasks that file systems need to do.
+The main technical challenge in this work will be to learn how to effectively communicate with Google Drive via its [RESTful API](https://developers.google.com/drive/v1/reference/) to list/download/upload/etc. files. Once you learn how to do that, implementing the file system should not be too difficult. BrowserFS provides many useful tools for most of the common tasks that file systems need to do.
 
 ### Ideal Skills
 
