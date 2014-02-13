@@ -5,7 +5,7 @@ BrowserFS unifies many sources and sinks of data under a consistent file system 
 These skills apply to all of the ideas below.
 
 * Experience with JavaScript (we actually use [TypeScript](http://www.typescriptlang.org/), but it doesn't take long to learn)
-* Familiarity with file systems, and writing programs that interact with them.
+* Familiarity with file systems, and writing programs that interact with them. Especially if you have ever used the NodeJS file system API, or the C API that it is based off of.
 
 # Ideas
 
@@ -27,5 +27,19 @@ You will need to become familiar with how GWT works, especially its [JavaScript 
 * Experience with GWT.
 
 ## Cloud storage backend for Google Drive
+
+We currently provide a cloud storage backend for [Dropbox](https://github.com/jvilk/BrowserFS/blob/master/src/backend/dropbox.ts). This project would implement a similar backend for Google Drive.
+
+Implementing a backend with read/write support in BrowserFS is actually fairly straightforward. It requires implementing about 10 methods (see the [Dropbox backend](https://github.com/jvilk/BrowserFS/blob/master/src/backend/dropbox.ts)). This would be the first goal for the project, and is enough work for one summer.
+
+The second goal for the project, a stretch goal, is to make the backend more efficient. There are auxiliary methods that you can implement in order to do this. There are also more advanced optimizations that you can do. For example, you can use Google Drive's support to download only *portions* of a file to prevent downloading more data than needed.
+ 
+### Technical Challenges
+
+The main technical challenge in this work will be to learn how to effectively communicate with Google Drive to list/download/upload/etc. files. Once you learn how to do that, implementing the file system should not be too difficult. BrowserFS provides many useful tools for most of the common tasks that file systems need to do.
+
+### Ideal Skills
+
+* Experience with RESTful web services. The [Google Drive API](https://developers.google.com/drive/v1/reference/) is exposed as a RESTful web service.
 
 ## Speed regression test suite
