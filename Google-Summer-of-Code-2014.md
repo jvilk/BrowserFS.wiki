@@ -56,4 +56,8 @@ We recommend that the student work *backward* -- e.g. implement the benchmark su
 
 ### Technical Challenges
 
+The main technical challenge is designing and implementing the test suite runner, especially since BrowserFS has many asynchronous APIs. We use a fairly simple system in the test runner that can be reused that involves counting the number of asynchronous API calls that are pending; when the count hits 0, we trigger a callback. Once that issue is surmounted, the next challenge is integrating the benchmark runner into our build system to make it easy to run.
+
 ### Ideal Skills
+
+* 
