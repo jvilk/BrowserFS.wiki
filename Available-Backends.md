@@ -64,7 +64,7 @@
 
 ## XmlHttpRequest
 
-* **Constructor**: `new BrowserFS.FileSystems.XmlHttpRequest(listing_url, prefix_url);`
+* **Constructor**: `new BrowserFS.FileSystem.XmlHttpRequest(listing_url, prefix_url);`
 
 In the constructor, `XmlHttpRequest` will fetch the file system index from `listing_url`, parse it, and populate its index. Note that `prefix_url` is not prepended to `listing_url`. The file system index must be generated using `tools/XHRIndexer.coffee`.
 
