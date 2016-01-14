@@ -64,13 +64,30 @@
 
 ## XmlHttpRequest
 
-* **Constructor**: `new BrowserFS.FileSystem.XmlHttpRequest(listing_url, prefix_url);`
+* **Constructor**: `new BrowserFS.FileSystem.XmlHttpRequest(listing_url, prefix_url);` or `new BrowserFS.FileSystem.XmlHttpRequest(listingObject, prefixUrl);`
 
 In the constructor, `XmlHttpRequest` will fetch the file system index from `listing_url`, parse it, and populate its index. Note that `prefix_url` is not prepended to `listing_url`. The file system index must be generated using `tools/XHRIndexer.coffee`.
 
 `prefix_url` is prepended to any file locations in the file index. e.g. if `prefix_url = 'data/`, and the user wants to open the file `/foo.txt`, the file system will fetch file `data/foo.txt`.
 
 Defaults to `listing_url = index.json`, and `prefix_url = ""`.
+
+The `listingObject` form takes a listing object using literals. Example:
+
+```{json}
+{
+  "home": {
+    "jvilk": {
+      "someFile.txt": null,
+      "someDir": {
+         // Empty directory
+       }
+    }
+  }
+}
+```
+
+*This example has the folder `/home/jvilk` with subfile `someFile.txt` and subfolder `someDir`.*
 
 ## Zip FS
 
