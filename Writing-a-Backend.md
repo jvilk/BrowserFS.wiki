@@ -9,7 +9,7 @@ If you write a backend for BrowserFS, you get the following for free:
 * **Test Suite Support**: BrowserFS contains a comprehensive test suite for each command type that can be run on any backend. The tests are configured to test only the commands that the backend under test supports (e.g. if your file system does not support permissions, the permission tests will detect this and automatically pass).
 * **Node API Compatibility**: BrowserFS handles translating the Node `fs` API, which has some optional arguments and default values for arguments, into a more concrete form where everything is explicitly specified. It also translates some Node functions as compositions of "core" Node `fs` functions, which reduces the number of methods you need to implement and test.
 * **Cross filesystem support**: BrowserFS' `MountableFileSystem` will automatically handle operations that may span multiple filesystems. For example, if a user renames a file from `/mnt/dropbox/Foo.bar` to `/mnt/localStorage/Foo.bar`, BrowserFS will read the file from the Dropbox filesystem, write to the `localStorage` filesystem, and then delete it from the Dropbox filesystem. File systems do not need to know about each other.
-* *[Planned for the future]* **WebWorker Support**: BrowserFS will automatically proxy file operations across the WebWorker boundary with no individual filesystem support required.
+* **WebWorker Support**: BrowserFS will automatically proxy file operations across the WebWorker boundary with no individual filesystem support required.
 
 Writing a Backend
 -----------------
